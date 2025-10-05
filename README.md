@@ -1,16 +1,25 @@
-# popular_people
+# 🌟 Popular People App
 
-A new Flutter project.
+A Flutter application that displays information and images of famous people using REST API.
 
-## Getting Started
+## 📱 Features
+- View list of popular people
+- See detailed information with photos
+- Zoom and download images
+- Smooth and responsive UI
 
-This project is a starting point for a Flutter application.
+## 🛠️ Built With
+- **Flutter & Dart**
+- **REST API Integration**
+- **Provider/BLoC for state management**
+- **Clean UI design**
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Screenshots
+(Add your screenshots here later)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 💡 About
+This app was created as a practice project to improve Flutter and API integration skills.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 👤 Author
+**Ahmed Reda**  
+[GitHub Profile](https://github.com/a7-reda)
